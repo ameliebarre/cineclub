@@ -4,6 +4,10 @@ import { ApiError } from './ApiError';
 
 export const httpClient = axios.create({
   baseURL: env.TMDB_API_URL,
+  timeout: 10000,
+  headers: {
+    Accept: 'application/json',
+  },
 });
 
 httpClient.interceptors.response.use(
@@ -12,8 +16,8 @@ httpClient.interceptors.response.use(
     if (axios.isAxiosError(error)) {
       const status = error.response?.status;
       const message =
-        (error.response?.data as { status_message?: string } | undefined)?.status_message ??
-        error.message;
+        (error.response?.data as { status_message?: string } | undefined)
+          ?.status_message ?? error.message;
       return Promise.reject(new ApiError(message, status));
     }
 
