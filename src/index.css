@@ -1,7 +1,7 @@
 :root {
-  --text: #111111;
-  --text-h: #08060d;
-  --bg: #fff;
+  --text: #ededed;
+  --text-h: #ffffff;
+  --bg: #111111;
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
   --accent: #aa3bff;
@@ -32,6 +32,7 @@
 
 body {
   margin: 0;
+  background: var(--bg);
 }
 
 h1,

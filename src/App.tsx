@@ -1,10 +1,14 @@
+import { Outlet } from 'react-router';
 import './App.css';
 
 function App() {
   return (
-    <main>
+    <>
       <header>CinéClub</header>
-    </main>
+      <main>
+        <Outlet />
+      </main>
+    </>
   );
 }
 

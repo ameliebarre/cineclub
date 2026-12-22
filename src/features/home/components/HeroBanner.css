@@ -1,0 +1,81 @@
+.hero-banner {
+  position: relative;
+  width: 100%;
+  min-height: 640px;
+  background-color: var(--bg);
+  background-size: cover;
+  background-position: center 20%;
+}
+
+.hero-banner__overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  box-sizing: border-box;
+  padding: 48px 64px;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(17, 17, 17, 0) 0%,
+      rgba(17, 17, 17, 0.25) 55%,
+      rgba(17, 17, 17, 0.85) 100%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(17, 17, 17, 0.7) 0%,
+      rgba(17, 17, 17, 0.25) 45%,
+      rgba(17, 17, 17, 0) 75%
+    );
+}
+
+.hero-banner__content {
+  max-width: 640px;
+}
+
+.hero-banner__title {
+  margin: 0 0 16px;
+}
+
+.hero-banner__genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+}
+
+.hero-banner__genre {
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.hero-banner__overview {
+  font-size: 16px;
+  line-height: 150%;
+  margin: 0 0 16px;
+}
+
+.hero-banner__meta {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.hero-banner__rating {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .hero-banner {
+    min-height: 460px;
+  }
+
+  .hero-banner__overlay {
+    padding: 32px 24px;
+  }
+}
